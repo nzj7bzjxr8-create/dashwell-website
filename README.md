@@ -22,6 +22,8 @@ now 301-redirects it to the custom domain — it is no longer an independent fal
 | **Promo** (campaign kits + ASC paste) | https://dashwellsolutions.com/promo/ |
 | ↳ Retirement (Dashwell 1.4) | https://dashwellsolutions.com/promo/retirement/ |
 | ↳ App Store paste kit | https://dashwellsolutions.com/promo/retirement/app-store.html |
+| ↳ SheetStand 2.1 (play along) | https://dashwellsolutions.com/promo/sheetstand-2.1/ |
+| ↳ App Store paste kit | https://dashwellsolutions.com/promo/sheetstand-2.1/app-store.html |
 | SheetStand | https://dashwellsolutions.com/sheetstand/ |
 | ↳ Support | https://dashwellsolutions.com/sheetstand/support.html |
 | FormatStand | https://dashwellsolutions.com/formatstand/ |
@@ -76,7 +78,8 @@ docs/
   compare/, sheetstand/, formatstand/, dashwell/
   findash/, dashcsv/
   promo/           # Dashwell Solutions promo hub (campaign kits + ASC paste)
-    retirement/    # first live campaign (Dashwell 1.4); more apps can follow
+    retirement/    # Dashwell 1.4 retirement campaign
+    sheetstand-2.1/ # SheetStand 2.1 backing-tracks campaign
   style.css        # shared base sheet (see the warning below)
   home.css, home.js # home page grid + app detail popup
   assets/
@@ -87,11 +90,11 @@ docs/
 
 ### Promo hub (expandable across apps)
 
-`/promo/` is the **Dashwell Solutions** promo area (nav **Promo**). It starts with Dashwell
-campaigns (Retirement / 1.4 flyer + App Store Connect paste kit) and is meant to grow to
-**Portfolio / Dashboard Creator**, **DashCSV**, **SheetStand**, and **FormatStand** when those
-kits exist. Add a real campaign folder + hub card when ready; do **not** invent empty cards.
-See [`docs/promo/README.md`](docs/promo/README.md). Sitemap already lists `/promo/`.
+`/promo/` is the **Dashwell Solutions** promo area (nav **Promo**). Live kits: Dashwell
+Retirement (1.4) and SheetStand 2.1 (backing tracks / Apple Music). Meant to grow to
+**Portfolio / Dashboard Creator**, **DashCSV**, and **FormatStand** when those kits exist.
+Add a real campaign folder + hub card when ready; do **not** invent empty cards.
+See [`docs/promo/README.md`](docs/promo/README.md). Sitemap lists `/promo/` and active paste kits.
 
 
 ### Adding a new app

@@ -1,0 +1,12 @@
+# SheetStand 2.1 promo — SMS drafts
+# Tone: personal, calm. Lead with backing tracks / Apple Music. Soft ask.
+# Links: https://dashwellsolutions.com/sheetstand/  ·  App Store: SheetStand: Your Score Library
+
+--- VARIANT A (Apple Music + recording, ~340 chars) ---
+Hi — if you keep sheet-music PDFs and practice with a track, SheetStand 2.1 on iPad/Mac/iPhone can pull a backing from Apple Music (import a song you own, or link a stream) or trim a screen recording to the part you play. Local library in your iCloud Drive. Free on the App Store. https://dashwellsolutions.com/sheetstand/  Happy to help if useful.
+
+--- VARIANT B (shorter, ~250 chars) ---
+Quick note: SheetStand 2.1 adds more ways to play along — Apple Music backing tracks, trimmed recordings, metronome, and a reference beside your score. iPad-first, also Mac & iPhone. Free, no account. https://dashwellsolutions.com/sheetstand/
+
+--- VARIANT C (soft ask, ~290 chars) ---
+Sharing something I built in case it’s useful: SheetStand is a PDF score library with a full-screen practice stand — now with Apple Music or a recording as the backing track. Private on your device / iCloud Drive. Details: https://dashwellsolutions.com/sheetstand/  No pressure either way.
