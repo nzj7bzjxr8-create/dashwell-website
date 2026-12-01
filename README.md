@@ -18,7 +18,9 @@ now 301-redirects it to the custom domain — it is no longer an independent fal
 | Hub / Home | https://dashwellsolutions.com/ |
 | About | https://dashwellsolutions.com/about.html |
 | Contact | https://dashwellsolutions.com/contact.html |
-| Compare | https://dashwellsolutions.com/compare/ |
+| Compare (Money) | https://dashwellsolutions.com/compare/ |
+| Music | https://dashwellsolutions.com/music/ |
+| Utilities | https://dashwellsolutions.com/utilities/ |
 | **Promo** (campaign kits + ASC paste) | https://dashwellsolutions.com/promo/ |
 | ↳ Retirement (Dashwell 1.4) | https://dashwellsolutions.com/promo/retirement/ |
 | ↳ App Store paste kit | https://dashwellsolutions.com/promo/retirement/app-store.html |
@@ -76,7 +78,7 @@ git push                 # branch: master
 ```
 docs/
   index.html, about.html, contact.html, privacy.html, terms.html
-  compare/, sheetstand/, formatstand/, dawnwell/, dashwell/
+  compare/, music/, utilities/, sheetstand/, formatstand/, dawnwell/, dashwell/
   findash/, dashcsv/
   promo/           # Dashwell Solutions promo hub (campaign kits + ASC paste)
     retirement/    # Dashwell 1.4 retirement campaign
