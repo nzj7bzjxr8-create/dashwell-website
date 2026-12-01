@@ -15,9 +15,9 @@
      icon        required  path to the app icon, relative to the site root
      tagline     optional  one short line under the name in the popup
      summary     required  1-2 sentences shown on the tile
-     families    optional  ["money"] | ["music"]. Drives BOTH the Money/Music
-                           filter and the coloured category badge that leads
-                           each tile - see DASHWELL_FAMILY_LABELS below.
+     families    optional  ["money"] | ["music"] | ["utilities"]. Drives BOTH
+                           the family filter and the coloured category badge
+                           that leads each tile - see DASHWELL_FAMILY_LABELS.
      platforms   optional  any of "mac", "ipad", "iphone" -> platform filters
      chips       optional  platform labels shown after the category badge,
                            e.g. ["Mac", "iPad"]. Do not repeat the category
@@ -40,7 +40,8 @@
    in home.css to give it a colour - without one it falls back to grey. */
 window.DASHWELL_FAMILY_LABELS = {
   money: "Finance",
-  music: "Music"
+  music: "Music",
+  utilities: "Utilities"
 };
 
 window.DASHWELL_CATALOG = [
@@ -330,5 +331,29 @@ window.DASHWELL_CATALOG = [
     ],
     appStore: "https://apps.apple.com/app/formatstand-audio-converter/id6805688145",
     page: "formatstand/"
+  },
+
+  {
+    slug: "dawnwell",
+    name: "Dawnwell",
+    icon: "assets/dawnwell-icon.png",
+    tagline: "Startup manager for Mac — coming soon",
+    summary: "Manage what starts after you log in — delayed, one at a time, hidden or shown — to help minimize startup conflicts and false permission prompts. Coming soon for Mac.",
+    families: ["utilities"],
+    platforms: ["mac"],
+    chips: ["Mac", "Coming soon"],
+    description: [
+      "Dawnwell is a new Mac utility from Dashwell LLC. It starts the apps you choose after login settles: delayed, one at a time, and hidden or shown per app.",
+      "When many Login Items open at once, apps can collide and the system can show false permission prompts. Dawnwell waits, then opens your list in order to help minimize those conflicts. Local-first, no account, no subscription planned."
+    ],
+    highlights: [
+      "Delayed, one-at-a-time startup list after login",
+      "Hidden or Shown per app",
+      "Helps minimize login startup and permission conflicts",
+      "Opt-in “Open Dawnwell at login” — off until you turn it on",
+      "Coming soon on the Mac App Store"
+    ],
+    meta: { platform: "macOS · Coming soon" },
+    page: "dawnwell/"
   }
 ];

@@ -160,8 +160,9 @@
   background: var(--ink);
   padding: 4px 10px;
 }
-.cat-money { background: #047857; }   /* finance green, darkened for contrast */
+.cat-money { background: #047857; }       /* finance green, darkened for contrast */
 .cat-music { background: #6d28d9; }
+.cat-utilities { background: #b45309; }   /* dawn amber for the utilities family */
 
 /* ---------- App detail dialog ---------- */
 #app-modal {

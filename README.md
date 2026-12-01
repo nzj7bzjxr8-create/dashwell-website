@@ -28,6 +28,7 @@ now 301-redirects it to the custom domain — it is no longer an independent fal
 | ↳ Support | https://dashwellsolutions.com/sheetstand/support.html |
 | FormatStand | https://dashwellsolutions.com/formatstand/ |
 | ↳ Support | https://dashwellsolutions.com/formatstand/support.html |
+| Dawnwell (upcoming) | https://dashwellsolutions.com/dawnwell/ |
 | Dashwell | https://dashwellsolutions.com/dashwell/ |
 | ↳ Support | https://dashwellsolutions.com/dashwell/support.html |
 | ↳ User Guide | https://dashwellsolutions.com/dashwell/guide.html |
@@ -75,7 +76,7 @@ git push                 # branch: master
 ```
 docs/
   index.html, about.html, contact.html, privacy.html, terms.html
-  compare/, sheetstand/, formatstand/, dashwell/
+  compare/, sheetstand/, formatstand/, dawnwell/, dashwell/
   findash/, dashcsv/
   promo/           # Dashwell Solutions promo hub (campaign kits + ASC paste)
     retirement/    # Dashwell 1.4 retirement campaign
@@ -118,10 +119,11 @@ The contact form ships as a plain text field and is upgraded to the picker by th
 it still works if the script fails to load.
 
 `privacy.html` and `terms.html` are written to cover **every** app Dashwell LLC publishes, by
-family (finance apps / music apps) rather than by name, so a new app is covered the day it
+family (finance / music / utilities) rather than by name, so a new app is covered the day it
 ships. Names appear only as "at the date above" examples — refresh them when convenient, not as
 a release blocker. A new app in an existing family needs no edit to either page; a genuinely new
-*kind* of app needs a new family bullet in both.
+*kind* of app needs a new family bullet in both (and a `DASHWELL_FAMILY_LABELS` entry plus a
+`.cat-<key>` colour in `home.css`).
 
 ## GitHub Pages setup
 

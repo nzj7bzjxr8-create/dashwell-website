@@ -32,11 +32,12 @@
   /* Filter definitions. A chip only appears if some app actually matches it,
      so a new app with a new platform needs no change here beyond the label. */
   var FILTERS = [
-    { id: 'all',    label: 'All apps', match: function () { return true; } },
-    { id: 'money',  label: 'Money',    match: function (t) { return fam(t, 'money'); } },
-    { id: 'music',  label: 'Music',    match: function (t) { return fam(t, 'music'); } },
-    { id: 'mac',    label: 'Mac',      match: function (t) { return plat(t, 'mac'); } },
-    { id: 'mobile', label: 'iPhone & iPad',
+    { id: 'all',       label: 'All apps',  match: function () { return true; } },
+    { id: 'money',     label: 'Money',     match: function (t) { return fam(t, 'money'); } },
+    { id: 'music',     label: 'Music',     match: function (t) { return fam(t, 'music'); } },
+    { id: 'utilities', label: 'Utilities', match: function (t) { return fam(t, 'utilities'); } },
+    { id: 'mac',       label: 'Mac',       match: function (t) { return plat(t, 'mac'); } },
+    { id: 'mobile',    label: 'iPhone & iPad',
       match: function (t) { return plat(t, 'ipad') || plat(t, 'iphone'); } }
   ];
 
