@@ -344,16 +344,34 @@ window.DASHWELL_CATALOG = [
     chips: ["Mac", "Coming soon"],
     description: [
       "Dawnwell is a new Mac utility from Dashwell LLC. It starts the apps you choose after login settles: delayed, one at a time, and hidden or shown per app.",
-      "When many Login Items open at once, apps can collide and the system can show false permission prompts. Dawnwell waits, then opens your list in order to help minimize those conflicts. Local-first, no account, no subscription planned."
+      "Why it helps: when a dozen apps start in the same few seconds, macOS can show false permission prompts for apps that already have access, login turns sluggish, and windows pop up everywhere. Dawnwell waits, then opens your list in order, for a calmer, more productive start. Local-first, no account, no subscription."
     ],
     highlights: [
-      "Delayed, one-at-a-time startup list after login",
-      "Hidden or Shown per app",
-      "Helps minimize login startup and permission conflicts",
-      "Opt-in “Open Dawnwell at login” — off until you turn it on",
-      "Coming soon on the Mac App Store"
+      "Helps minimize false permission prompts at login",
+      "Delayed, one-at-a-time startup list, Hidden or Shown per app",
+      "See what started at login, with one-click Add",
+      "Startup progress panel and Test Run without restarting",
+      "Backups with export, import and guided restore",
+      "Free to try; a one-time unlock starts every app — no subscription"
     ],
     meta: { platform: "macOS · Coming soon" },
+    shots: [
+      { src: "assets/shots/dawnwell/dawnwell-startup-list-mac.png",
+        alt: "Dawnwell on Mac showing the startup list, each app set to Hidden or Shown, and the wait after login",
+        caption: "Calm logins, one app at a time", w: 1280, h: 800 },
+      { src: "assets/shots/dawnwell/dawnwell-progress-panel-mac.png",
+        alt: "Dawnwell's startup progress panel showing the next app to open and the time left",
+        caption: "Know when startup is done", w: 1280, h: 800 },
+      { src: "assets/shots/dawnwell/dawnwell-started-at-login-mac.png",
+        alt: "Dawnwell listing the apps that started at this login, with Add buttons",
+        caption: "See what started at login", w: 1280, h: 800 },
+      { src: "assets/shots/dawnwell/dawnwell-test-run-mac.png",
+        alt: "A Dawnwell Test Run result with every app opened in order and hidden apps confirmed hidden",
+        caption: "Test it without restarting", w: 1280, h: 800 },
+      { src: "assets/shots/dawnwell/dawnwell-backups-mac.png",
+        alt: "Dawnwell's backups, including the automatic Before Dawnwell record",
+        caption: "Back up and restore your setup", w: 1280, h: 800 }
+    ],
     page: "dawnwell/"
   }
 ];
