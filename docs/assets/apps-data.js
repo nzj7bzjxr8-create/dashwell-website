@@ -379,11 +379,11 @@ window.DASHWELL_CATALOG = [
     slug: "namewell",
     name: "Namewell",
     icon: "assets/namewell-icon.png",
-    tagline: "Batch file renamer — coming soon",
-    summary: "Rename a whole folder in one go, see every new name first, catch clashing names before they happen and undo any rename. Coming soon for iPhone, iPad and Mac.",
+    tagline: "Batch file renamer for iPhone, iPad and Mac",
+    summary: "Rename a whole folder in one go, see every new name first, catch clashing names before they happen and undo any rename.",
     families: ["utilities"],
     platforms: ["mac", "ipad", "iphone"],
-    chips: ["iPhone · iPad · Mac", "Coming soon"],
+    chips: ["iPhone · iPad · Mac"],
     description: [
       "Namewell is a new utility from Dashwell LLC that renames many files at once: photos from a trip, scans, invoices, downloads. Stack up simple rules and see every new name before anything changes.",
       "Why it helps: renaming by hand is slow and error-prone, and most batch renamers change files first and let you find the damage later. Namewell stops when two names would clash, writes every batch down before it runs, and can undo any rename. No account, no internet access, no subscription."
@@ -396,7 +396,7 @@ window.DASHWELL_CATALOG = [
       "Built-in and saved presets, shareable as a file",
       "Free to try; a one-time purchase renames any number of files — no subscription"
     ],
-    meta: { platform: "iOS · iPadOS · macOS · Coming soon" },
+    meta: { platform: "iOS · iPadOS · macOS" },
     shots: [
       { src: "assets/shots/namewell/namewell-preview-mac.png",
         alt: "Namewell on Mac with the rule stack on the left and every file's current and new name side by side",
@@ -411,6 +411,7 @@ window.DASHWELL_CATALOG = [
         alt: "Namewell's Rename History on iPhone with an Undo button for each rename",
         caption: "Undo any rename", w: 460, h: 1000 }
     ],
+    appStore: "https://apps.apple.com/app/namewell-batch-file-renamer/id6846821375",
     page: "namewell/"
   }
 ];
