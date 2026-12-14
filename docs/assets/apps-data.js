@@ -398,6 +398,9 @@ window.DASHWELL_CATALOG = [
     ],
     meta: { platform: "iOS · iPadOS · macOS · Coming soon" },
     shots: [
+      { src: "assets/shots/namewell/namewell-preview-mac.png",
+        alt: "Namewell on Mac with the rule stack on the left and every file's current and new name side by side",
+        caption: "Every new name, side by side", w: 1280, h: 874 },
       { src: "assets/shots/namewell/namewell-preview-ipad.png",
         alt: "Namewell on iPad renaming trip photos to the date and a number, with every new name shown before renaming",
         caption: "See every new name first", w: 825, h: 1100 },
