@@ -31,6 +31,7 @@ now 301-redirects it to the custom domain — it is no longer an independent fal
 | FormatStand | https://dashwellsolutions.com/formatstand/ |
 | ↳ Support | https://dashwellsolutions.com/formatstand/support.html |
 | Dawnwell (upcoming) | https://dashwellsolutions.com/dawnwell/ |
+| Namewell (upcoming) | https://dashwellsolutions.com/namewell/ |
 | Dashwell | https://dashwellsolutions.com/dashwell/ |
 | ↳ Support | https://dashwellsolutions.com/dashwell/support.html |
 | ↳ User Guide | https://dashwellsolutions.com/dashwell/guide.html |
