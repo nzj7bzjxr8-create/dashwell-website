@@ -373,5 +373,41 @@ window.DASHWELL_CATALOG = [
         caption: "Back up and restore your setup", w: 1280, h: 800 }
     ],
     page: "dawnwell/"
+  },
+
+  {
+    slug: "namewell",
+    name: "Namewell",
+    icon: "assets/namewell-icon.png",
+    tagline: "Batch file renamer — coming soon",
+    summary: "Rename a whole folder in one go, see every new name first, catch clashing names before they happen and undo any rename. Coming soon for iPhone, iPad and Mac.",
+    families: ["utilities"],
+    platforms: ["mac", "ipad", "iphone"],
+    chips: ["iPhone · iPad · Mac", "Coming soon"],
+    description: [
+      "Namewell is a new utility from Dashwell LLC that renames many files at once: photos from a trip, scans, invoices, downloads. Stack up simple rules and see every new name before anything changes.",
+      "Why it helps: renaming by hand is slow and error-prone, and most batch renamers change files first and let you find the damage later. Namewell stops when two names would clash, writes every batch down before it runs, and can undo any rename. No account, no internet access, no subscription."
+    ],
+    highlights: [
+      "Live preview of every new name, changes highlighted",
+      "Ten kinds of rules: replace, regex, add, remove, case, numbers, dates, tokens, lists, extensions",
+      "Clashing or taken names caught before anything changes",
+      "Undo right away or later from Rename History",
+      "Built-in and saved presets, shareable as a file",
+      "Free to try; a one-time purchase renames any number of files — no subscription"
+    ],
+    meta: { platform: "iOS · iPadOS · macOS · Coming soon" },
+    shots: [
+      { src: "assets/shots/namewell/namewell-preview-ipad.png",
+        alt: "Namewell on iPad renaming trip photos to the date and a number, with every new name shown before renaming",
+        caption: "See every new name first", w: 825, h: 1100 },
+      { src: "assets/shots/namewell/namewell-problems-iphone.png",
+        alt: "Namewell on iPhone showing two scans that would get the same name, marked in red",
+        caption: "Problems caught first", w: 460, h: 1000 },
+      { src: "assets/shots/namewell/namewell-history-iphone.png",
+        alt: "Namewell's Rename History on iPhone with an Undo button for each rename",
+        caption: "Undo any rename", w: 460, h: 1000 }
+    ],
+    page: "namewell/"
   }
 ];
