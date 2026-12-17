@@ -413,5 +413,44 @@ window.DASHWELL_CATALOG = [
     ],
     appStore: "https://apps.apple.com/app/namewell-batch-file-renamer/id6846821375",
     page: "namewell/"
+  },
+
+  {
+    slug: "tidywell",
+    name: "Tidywell",
+    icon: "assets/tidywell-icon.png",
+    tagline: "Contact cleaner — coming soon",
+    summary: "Find duplicate contacts, even ones that aren't exact, tidy messy details and see every change first. A backup is saved before anything changes, and every change can be undone.",
+    families: ["utilities"],
+    platforms: ["mac", "ipad", "iphone"],
+    chips: ["iPhone · iPad · Mac", "Coming soon"],
+    description: [
+      "Tidywell is a new utility from Dashwell LLC that cleans up the address book already on your iPhone, iPad or Mac. It finds the same person across iCloud, Google, Exchange and other accounts, explains why the cards match, and shows the merged card before anything changes.",
+      "Why it helps: duplicates and half-finished cards pile up as accounts sync, and most contact cleaners merge first and let you find what went missing later. Tidywell saves a backup of every card first and can undo any change. Your contacts never leave your device: no account, no internet access, no subscription."
+    ],
+    highlights: [
+      "Duplicates found by nickname, name order, small typos and any phone format, each with its reasons",
+      "Field-by-field preview of the merged card, with nothing dropped",
+      "Contacts Checkup: one score and everything that needs attention",
+      "Fix-ups for phone formats, names and spaces, saved as Presets",
+      "A backup before every change, and undo from History",
+      "Free to try; a one-time purchase removes the limit — no subscription"
+    ],
+    meta: { platform: "iOS · iPadOS · macOS · Coming soon" },
+    shots: [
+      { src: "assets/shots/tidywell/tidywell-duplicates-mac.png",
+        alt: "Tidywell on Mac with duplicate groups and their reasons on the left and a preview of the merged card on the right",
+        caption: "Every duplicate, with its reasons", w: 1280, h: 875 },
+      { src: "assets/shots/tidywell/tidywell-fixups-ipad.png",
+        alt: "Tidywell on iPad with fix-up rules above a preview of every card that would change",
+        caption: "Tidy everything at once", w: 825, h: 1100 },
+      { src: "assets/shots/tidywell/tidywell-merge-iphone.png",
+        alt: "Tidywell on iPhone showing three Elizabeth Taylor cards and the merged card they would become",
+        caption: "See the merged card first", w: 460, h: 1000 },
+      { src: "assets/shots/tidywell/tidywell-backup-iphone.png",
+        alt: "Tidywell's Backup and Export screen on iPhone with backup, restore, export and import",
+        caption: "Backed up and undoable", w: 460, h: 1000 }
+    ],
+    page: "tidywell/"
   }
 ];
