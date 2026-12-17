@@ -32,6 +32,7 @@ now 301-redirects it to the custom domain — it is no longer an independent fal
 | ↳ Support | https://dashwellsolutions.com/formatstand/support.html |
 | Dawnwell (upcoming) | https://dashwellsolutions.com/dawnwell/ |
 | Namewell | https://dashwellsolutions.com/namewell/ |
+| Tidywell (upcoming) | https://dashwellsolutions.com/tidywell/ |
 | Dashwell | https://dashwellsolutions.com/dashwell/ |
 | ↳ Support | https://dashwellsolutions.com/dashwell/support.html |
 | ↳ User Guide | https://dashwellsolutions.com/dashwell/guide.html |
@@ -164,7 +165,7 @@ layout after side-by-side feedback; the per-app detail pages were kept, and the 
 
 ### Adding screenshots
 
-All six apps have screenshots (Dawnwell's come from its App Store set, at 1280×800). Drop new images in `docs/assets/shots/<slug>/` and
+Every app has screenshots (Dawnwell's come from its App Store set, at 1280×800). Drop new images in `docs/assets/shots/<slug>/` and
 list them in that app's `shots` array, with `alt`, an optional `caption`, and the image's real
 `w`/`h` so the rail reserves space and does not jump. An app with no screenshots simply renders
 no rail — no placeholder, no gap. Dashwell Portfolio Creator reuses the existing images in
