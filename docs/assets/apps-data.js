@@ -93,23 +93,23 @@ window.DASHWELL_CATALOG = [
     name: "DashCSV",
     icon: "assets/dashcsv-icon.png",
     tagline: "A modern portfolio management & financial dashboard",
-    summary: "The established portfolio dashboard for Mac. Import broker CSVs, track tax lots, and monitor dividends and earnings under the DashCSV App Store brand.",
+    summary: "The established portfolio dashboard for Mac, iPad, and iPhone. Import broker CSVs, track tax lots, and monitor dividends and earnings under the DashCSV App Store brand.",
     families: ["money"],
-    platforms: ["mac"],
-    chips: ["Mac"],
+    platforms: ["mac", "ipad", "iphone"],
+    chips: ["Mac", "iPad", "iPhone"],
     description: [
-      "DashCSV turns broker CSV exports into a portfolio dashboard on your Mac — no account to create and nothing uploaded.",
-      "It shares its engine with Dashwell Portfolio Creator and remains the established App Store brand for Mac-only users."
+      "DashCSV turns broker CSV exports into a portfolio dashboard on your Mac, iPad, or iPhone — no account to create and nothing uploaded.",
+      "It shares its engine with Dashwell Portfolio Creator, includes Custom Modes for any CSV at no extra cost, and supports optional private iCloud sync across your devices."
     ],
     highlights: [
-      "Portfolio dashboard",
+      "Portfolio dashboard on Mac, iPad & iPhone",
       "Multi-broker CSV support",
       "Tax lot tracking",
       "Dividend and earnings event monitoring",
-      "Custom dashboards",
-      "Private and secure — data stays on your Mac"
+      "Free Custom dashboards for any CSV",
+      "Private and secure — data stays on your device"
     ],
-    meta: { platform: "macOS" },
+    meta: { version: "5.0.12", platform: "Mac, iPad & iPhone" },
     shots: [
       { src: "assets/shots/dashcsv/dashcsv-dashboard-mac.png",
         alt: "DashCSV portfolio dashboard on Mac with allocation donut, performance report and top gainers and losers",
@@ -122,7 +122,19 @@ window.DASHWELL_CATALOG = [
         caption: "Options monitor", w: 640, h: 400 },
       { src: "assets/shots/dashcsv/dashcsv-performance-report-mac.png",
         alt: "DashCSV performance analysis report on Mac with a per-holding performance chart",
-        caption: "Performance reports", w: 640, h: 400 }
+        caption: "Performance reports", w: 640, h: 400 },
+      { src: "assets/shots/dashcsv/dashcsv-dashboard-ipad.png",
+        alt: "DashCSV portfolio dashboard on iPad showing summary, top movers, allocation chart and performance metrics",
+        caption: "On iPad", w: 825, h: 1100 },
+      { src: "assets/shots/dashcsv/dashcsv-dashboard-iphone.png",
+        alt: "DashCSV portfolio dashboard on iPhone showing total value, day change and gain or loss",
+        caption: "On iPhone", w: 460, h: 1000 },
+      { src: "assets/shots/dashcsv/dashcsv-positions-iphone.png",
+        alt: "DashCSV positions list on iPhone with account filter, actual or combined view and gain or loss per holding",
+        caption: "Positions on iPhone", w: 460, h: 1000 },
+      { src: "assets/shots/dashcsv/dashcsv-custom-iphone.png",
+        alt: "DashCSV Custom Mode home inventory table on iPhone",
+        caption: "Custom Modes on iPhone", w: 460, h: 1000 }
     ],
     appStore: "https://apps.apple.com/app/dashcsv/id6759270039",
     page: "dashcsv/"
