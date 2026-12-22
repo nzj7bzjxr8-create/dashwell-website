@@ -31,6 +31,7 @@ now 301-redirects it to the custom domain — it is no longer an independent fal
 | FormatStand | https://dashwellsolutions.com/formatstand/ |
 | ↳ Support | https://dashwellsolutions.com/formatstand/support.html |
 | Dawnwell | https://dashwellsolutions.com/dawnwell/ |
+| ↳ Dawnwell and Dawnwell Pro compared (linked from Utilities only: `/dawnwell/` is the App Store marketing URL, so it doesn't mention Pro) | https://dashwellsolutions.com/dawnwell/editions/ |
 | Namewell | https://dashwellsolutions.com/namewell/ |
 | Tidywell | https://dashwellsolutions.com/tidywell/ |
 | Dashwell | https://dashwellsolutions.com/dashwell/ |
