@@ -349,13 +349,13 @@ window.DASHWELL_CATALOG = [
     slug: "dawnwell",
     name: "Dawnwell",
     icon: "assets/dawnwell-icon.png",
-    tagline: "Startup manager for Mac — coming soon",
-    summary: "Manage what starts after you log in — delayed, one at a time, hidden or shown — to help minimize startup conflicts and false permission prompts. Coming soon for Mac.",
+    tagline: "Startup manager for Mac",
+    summary: "Manage what starts after you log in — delayed, one at a time, hidden or shown — to help minimize startup conflicts and false permission prompts.",
     families: ["utilities"],
     platforms: ["mac"],
-    chips: ["Mac", "Coming soon"],
+    chips: ["Mac"],
     description: [
-      "Dawnwell is a new Mac utility from Dashwell LLC. It starts the apps you choose after login settles: delayed, one at a time, and hidden or shown per app.",
+      "Dawnwell is a Mac utility from Dashwell LLC. It starts the apps you choose after login settles: delayed, one at a time, and hidden or shown per app.",
       "Why it helps: when a dozen apps start in the same few seconds, macOS can show false permission prompts for apps that already have access, login turns sluggish, and windows pop up everywhere. Dawnwell waits, then opens your list in order, for a calmer, more productive start. Local-first, no account, no subscription."
     ],
     highlights: [
@@ -366,7 +366,7 @@ window.DASHWELL_CATALOG = [
       "Backups with export, import and guided restore",
       "Free to try; a one-time unlock starts every app — no subscription"
     ],
-    meta: { platform: "macOS · Coming soon" },
+    meta: { platform: "macOS" },
     shots: [
       { src: "assets/shots/dawnwell/dawnwell-startup-list-mac.png",
         alt: "Dawnwell on Mac showing the startup list, each app set to Hidden or Shown, and the wait after login",
@@ -384,6 +384,7 @@ window.DASHWELL_CATALOG = [
         alt: "Dawnwell's backups, including the automatic Before Dawnwell record",
         caption: "Back up and restore your setup", w: 1280, h: 800 }
     ],
+    appStore: "https://apps.apple.com/app/dawnwell-startup-manager/id6841547312",
     page: "dawnwell/"
   },
 
@@ -431,11 +432,11 @@ window.DASHWELL_CATALOG = [
     slug: "tidywell",
     name: "Tidywell",
     icon: "assets/tidywell-icon.png",
-    tagline: "Contact cleaner — coming soon",
+    tagline: "Contact cleaner for iPhone and iPad",
     summary: "Find duplicate contacts, even ones that aren't exact, tidy messy details and see every change first. A backup is saved before anything changes, and every change can be undone.",
     families: ["utilities"],
     platforms: ["mac", "ipad", "iphone"],
-    chips: ["iPhone · iPad · Mac", "Coming soon"],
+    chips: ["iPhone · iPad", "Mac coming soon"],
     description: [
       "Tidywell is a new utility from Dashwell LLC that cleans up the address book already on your iPhone, iPad or Mac. It finds the same person across iCloud, Google, Exchange and other accounts, explains why the cards match, and shows the merged card before anything changes.",
       "Why it helps: duplicates and half-finished cards pile up as accounts sync, and most contact cleaners merge first and let you find what went missing later. Tidywell saves a backup of every card first and can undo any change. Your contacts never leave your device: no account, no internet access, no subscription."
@@ -448,7 +449,7 @@ window.DASHWELL_CATALOG = [
       "A backup before every change, and undo from History",
       "Free to try; a one-time purchase removes the limit — no subscription"
     ],
-    meta: { platform: "iOS · iPadOS · macOS · Coming soon" },
+    meta: { platform: "iOS · iPadOS · Mac coming soon" },
     shots: [
       { src: "assets/shots/tidywell/tidywell-duplicates-mac.png",
         alt: "Tidywell on Mac with duplicate groups and their reasons on the left and a preview of the merged card on the right",
@@ -463,6 +464,7 @@ window.DASHWELL_CATALOG = [
         alt: "Tidywell's Backup and Export screen on iPhone with backup, restore, export and import",
         caption: "Backed up and undoable", w: 460, h: 1000 }
     ],
+    appStore: "https://apps.apple.com/app/tidywell-contact-cleaner/id6847219864",
     page: "tidywell/"
   }
 ];

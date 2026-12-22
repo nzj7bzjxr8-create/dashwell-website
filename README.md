@@ -30,9 +30,9 @@ now 301-redirects it to the custom domain — it is no longer an independent fal
 | ↳ Support | https://dashwellsolutions.com/sheetstand/support.html |
 | FormatStand | https://dashwellsolutions.com/formatstand/ |
 | ↳ Support | https://dashwellsolutions.com/formatstand/support.html |
-| Dawnwell (upcoming) | https://dashwellsolutions.com/dawnwell/ |
+| Dawnwell | https://dashwellsolutions.com/dawnwell/ |
 | Namewell | https://dashwellsolutions.com/namewell/ |
-| Tidywell (upcoming) | https://dashwellsolutions.com/tidywell/ |
+| Tidywell | https://dashwellsolutions.com/tidywell/ |
 | Dashwell | https://dashwellsolutions.com/dashwell/ |
 | ↳ Support | https://dashwellsolutions.com/dashwell/support.html |
 | ↳ User Guide | https://dashwellsolutions.com/dashwell/guide.html |
